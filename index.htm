@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TodoApp</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="todo-app-page-ctn">
+      <div class="sidebar-ctn">
+        <div class="sidebar-top-ctn">
+          <div class="sidebar-header-ctn">
+            <div class="sidebar-header-icon-ctn">
+              <span class="material-symbols-outlined"> task_alt </span>
+            </div>
+
+            <div class="sidebar-header-text-ctn">
+              <h1>TodoApp</h1>
+            </div>
+          </div>
+
+          <div class="sidebar-btn-links-ctn">
+            <a href="#" class="sidebar-btn-link-ctn selected-btn-link-ctn">
+              <div class="sidebar-btn-icon-ctn">
+                <span class="material-symbols-outlined"> event_list </span>
+              </div>
+              <div class="sidebar-btn-text-ctn">
+                <p>All tasks</p>
+              </div>
+            </a>
+            <a href="#" class="sidebar-btn-link-ctn">
+              <div class="sidebar-btn-icon-ctn">
+                <span class="material-symbols-outlined">today</span>
+              </div>
+              <div class="sidebar-btn-text-ctn">
+                <p>Today</p>
+              </div>
+            </a>
+            <a href="#" class="sidebar-btn-link-ctn">
+              <div class="sidebar-btn-icon-ctn">
+                <span class="material-symbols-outlined">event_upcoming</span>
+              </div>
+              <div class="sidebar-btn-text-ctn">
+                <p>Upcoming</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="sidebar-bottom-ctn">
+          <a href="#" class="sidebar-btn-link-ctn">
+            <div class="sidebar-btn-icon-ctn">
+              <span class="material-symbols-outlined"> settings </span>
+            </div>
+            <div class="sidebar-btn-text-ctn">
+              <p>Settings</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="dashboard-ctn">
+        <div class="dashboard-header-ctn">
+          <div class="left-dash-header-ctn">
+            <div class="search-bar-input-grp-ctn">
+              <div class="search-bar-icon-ctn">
+                <span class="material-symbols-outlined">search</span>
+              </div>
+              <div class="search-bar-input-ctn">
+                <input type="text" placeholder="Search tasks..." />
+              </div>
+            </div>
+          </div>
+
+          <div class="right-dash-header-ctn">
+            <div class="right-header-icon-ctn" title="Switch to light mode">
+              <span class="material-symbols-outlined">light_mode</span>
+            </div>
+            <div class="right-header-icon-ctn" title="Notifications">
+              <span class="material-symbols-outlined"> notifications </span>
+            </div>
+            <div class="right-header-icon-ctn user-profile-img-ctn" title="User profile">
+              <img
+                src="./images/photo-1472099645785-5658abf4ff4e.avif"
+                alt="User prifile imgage"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-content-ctn">
+          <div class="dashboard-title-text-ctn">
+            <h1>All Tasks</h1>
+          </div>
+
+          <div class="todo-input-menu-ctn">
+            <div class="todo-input-grp-1-ctn">
+              <div class="input-grp-1-ctn">
+                <input type="text" placeholder="What do you need to do?" />
+              </div>
+              <div class="input-grp-1-icon-ctn">
+                <span class="material-symbols-outlined">add</span>
+              </div>
+            </div>
+
+            <div class="todo-input-grp-2-ctn">
+              <div class="filter-1-ctn">
+                <select name="filter-by-all" id="filter-by-all">
+
+                  <option value="filter-by-all">Filter by: All</option>
+                </select>
+              </div>
+              <div class="filter-1-ctn">
+                <select name="filter-by-date" id="filter-by-all">
+
+                  <option value="filter-by-all">Sort by: Date</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="todo-input-grp-3-ctn">
+              <div class="check-box-1-input-ctn">
+                <input type="checkbox" id="tasks">
+                <label for="tasks" >Finish design plan for the to-do app</label>
+              </div>
+              <div class="check-box-1-input-ctn">
+                <input type="checkbox" id="tasks">
+                <label for="tasks" >Buy groceries</label>
+              </div>
+              <div class="check-box-1-input-ctn">
+                <input type="checkbox" id="tasks">
+                <label for="tasks" >Call the bank</label>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
